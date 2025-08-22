@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="_1001312_Marjan_FitnessTracker.frmActivities" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>LAJcgRBIICAAgBBAABGgQQCDQEUA0hGAAMhqAAEDAMQ=</HashCode>
+      <FileName>frmActivities.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.frmCalories" Collapsed="true">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAAABCAAAAAAIACAABUCAAQUigBBIMAAAQAAABA=</HashCode>
+      <FileName>frmCalories.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.frmDashboard" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CYQAAgAAACAAEIAAAASUQAACIAoAIASQACAAASJACAE=</HashCode>
+      <FileName>frmDashboard.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.frmHome" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>frmHome.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.frmLogin" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAwAABAAICAEAAEAAASAAEACIIQkCAQAAAAAAABAAAQ=</HashCode>
+      <FileName>frmLogin.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.frmRegister" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAQQACACAAGAgCSAcEACAAQkAAAABgAAACAgAEA=</HashCode>
+      <FileName>frmRegister.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.frmUserGoal" Collapsed="true">
+    <Position X="2.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQgRCAKCAAABAAAACASAADAEQAwAQAAJBgAAABBMQ=</HashCode>
+      <FileName>frmUserGoal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.Program">
+    <Position X="4" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.UserImput" Collapsed="true">
+    <Position X="4" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UserImput.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.UserInfo">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UserInfo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.Properties.Resources" Collapsed="true">
+    <Position X="0.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAQAAAAAAEAAAAAABEEBCAQAAABAACAAAAAAAAIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_1001312_Marjan_FitnessTracker.Properties.Settings">
+    <Position X="2.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAIAAAAAABAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
